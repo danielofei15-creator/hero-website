@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dans Bright Solar Health Hospital</title>
+    <link rel="stylesheet" href="dentist.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>☀ Dans Bright Solar Health Hospital</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#registration">Registration</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Your Health Is Our Priority</h1>
+            <p>Quality healthcare, professional attention and compassionate care for everyone.</p>
+            <a href="#registration" class="button">Register Now</a>
+            <a href="tel:08028851185" class="button call">Call Hospital</a>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>Welcome to Our Hospital</h2>
+        <p>
+            Dans Bright Solar Health Hospital is committed to providing
+            quality healthcare in a clean, safe and friendly environment.
+            We care about your health and wellbeing.
+        </p>
+    </section>
+
+    <section class="services" id="services">
+        <h2>Our Medical Services</h2>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=600" alt="Medical consultation">
+                <h3>Medical Consultation</h3>
+                <p>Professional medical attention for patients.</p>
+            </div>
+
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=600" alt="Nurse caring for a patient">
+                <h3>Patient Care</h3>
+                <p>Friendly and compassionate patient care.</p>
+            </div>
+
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600" alt="Medical examination">
+                <h3>Medical Checkups</h3>
+                <p>Health examinations and medical assessments.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="team">
+        <h2>Our Healthcare Team at Work</h2>
+        <p>Dedicated healthcare professionals working together to care for patients.</p>
+
+        <div class="team-container">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600" alt="Healthcare professional">
+            <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=600" alt="Doctor caring for a patient">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600" alt="Healthcare workers">
+        </div>
+    </section>
+
+    <section class="registration" id="registration">
+        <h2>Patient Registration</h2>
+        <p>Fill in your details to request an appointment.</p>
+
+        <form id="registrationForm">
+
+            <input type="text" placeholder="Full Name" required>
+
+            <input type="number" placeholder="Age" min="1" required>
+
+            <select required>
+                <option value="">Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+
+            <input type="tel" placeholder="Phone Number" required>
+
+            <input type="email" placeholder="Email Address">
+
+            <input type="date" required>
+
+            <textarea placeholder="Describe your health concern"></textarea>
+
+            <button type="submit">Submit Registration</button>
+
+        </form>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Our Hospital</h2>
+        <p>We are ready to hear from you.</p>
+
+        <h3>08028851185</h3>
+
+        <a href="tel:08028851185" class="button call">📞 CALL NOW</a>
+    </section>
+
+    <footer>
+        <h3>Dans Bright Solar Health Hospital</h3>
+        <p>Committed to your health and wellbeing.</p>
+        <p>Phone: 08028851185</p>
+        <p>&copy; 2026 Dans Bright Solar Health Hospital. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById("registrationForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+            alert("Thank you! Your registration form has been submitted for this demo.");
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>

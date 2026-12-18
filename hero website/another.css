@@ -1,0 +1,70 @@
+.home-hero {
+    min-height: 680px;
+    padding: 140px 9% 70px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+    background: linear-gradient(120deg, #071426, #152b48);
+}
+
+.home-copy {
+    max-width: 600px;
+}
+
+.eyebrow {
+    color: var(--main-color);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.profile-hero {
+    min-height: 650px;
+    padding: 150px 20px 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Iron Man background image */
+.ironman-page .profile-hero {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.7)),
+        url("./Images/Endgame Iron Man.jpg");
+}
+
+/* Spider-Man background image */
+.spider-man-page .profile-hero {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.7)),
+        url("./Images/spiderman.png");
+}
+
+/* Superman background image */
+.super-man-page .profile-hero {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.65)),
+        url("./Images/download (5).jpg");
+}
+
+.profile-copy {
+    max-width: 750px;
+}
+
+.profile-copy h1 {
+    font-size: 65px;
+    line-height: 1.1;
+    margin-bottom: 18px;
+}
+
+.profile-copy > p:not(.eyebrow) {
+    font-size: 19px;
+    color: #ffffff;
+    margin-bottom: 25px;
+}
